@@ -82,7 +82,7 @@ app.use((req, res, next) => {
 var io = require('socket.io')(server, {
   allowEIO3: true
 });
-var port = process.env.PORT || settings.port;
+var port = process.env.PORT || 5000;
 exports.io = io;
 
 // Init sanitize-html
@@ -98,7 +98,7 @@ const Ban = require('./ban.js');
 Ban.init();
 
 // Start actually listening
-server.listen(port, function() {
+server.listen(port, '0.0.0.0', function() {
   console.log(
     " Welcome to BonziWORLD!\n",
     "Time to meme!\n",
