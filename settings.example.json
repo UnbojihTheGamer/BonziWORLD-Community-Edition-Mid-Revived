@@ -150,6 +150,7 @@
 		}
 	},
 	"consoleOutput": true,
+	"fileLogging": false,
 	"log": {
 		"info": {
 			"level": "info",

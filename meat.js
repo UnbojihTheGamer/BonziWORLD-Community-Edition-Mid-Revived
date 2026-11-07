@@ -237,7 +237,8 @@ let youtube_music_url = "";
   "https://www.youtube.com/watch?v=CDLyImqvqVY",
   "https://www.youtube.com/watch?v=Wt2rGmUmm2A",
   "https://www.youtube.com/watch?v=YnuYnzXUuGY",
-  "https://www.youtube.com/watch?v=exjhztp_IQY"
+  "https://www.youtube.com/watch?v=exjhztp_IQY",
+  "https://www.youtube.com/watch?v=JoZNvEoHY8E"
 */
 
 // the clusterfuck of video ids
@@ -257,7 +258,8 @@ var videoIdsCommercials = [
   "https://www.youtube.com/watch?v=3rvFiHa6rJk",
   "https://www.youtube.com/watch?v=DSYiXCEWsVc",
   "https://www.youtube.com/watch?v=AykkOSaLphY",
-  "https://www.youtube.com/watch?v=liqetY2e7a8"
+  "https://www.youtube.com/watch?v=liqetY2e7a8",
+  "https://www.youtube.com/watch?v=biW3I2402D0"
 ]
 var videoIds4PM2430PM = [
   "https://www.youtube.com/watch?v=n_sWTHQKr-s",
@@ -810,7 +812,110 @@ var videoIds25MinutesofMSAgent = [
   "https://www.youtube.com/watch?v=rjcJVX2fNFA", // MS Survivor
   "https://www.youtube.com/watch?v=5hzRfTXSiKA",
   "https://www.youtube.com/watch?v=xc6N_0YT2r8",
-  "https://www.youtube.com/watch?v=lLpp8VPUUfk"
+  "https://www.youtube.com/watch?v=lLpp8VPUUfk",
+  youtube_url + "oFjDBu19wNM", // A Conversation with Another Universe
+  youtube_url + "vAuI_8R6p9Q",
+  youtube_url + "Cvt_axiR7S8", // Bobi's Microsoft Agent Desktop Skits
+  youtube_url + "2obCsilcD9c",
+  youtube_url + "f9cmtUnTCYM",
+  youtube_url + "R7511sor4dA",
+  youtube_url + "3SOLs0sN4ec",
+  youtube_url + "m_JMrmB-y6E",
+  youtube_url + "vWZWP09J2q0",
+  youtube_url + "IT0jyzXl8Kc",
+  youtube_url + "0ZBFo5SSxBE",
+  youtube_url + "qIlTshMcg8g",
+  youtube_url + "OCaKEnA1CL8",
+  youtube_url + "tWyRbL3yaCo",
+  youtube_url + "QVZInj1Zcz0",
+  youtube_url + "0esbIifl558",
+  youtube_url + "cLwtktwgF7U",
+  youtube_url + "u3ju1EwXv2I",
+  youtube_url + "PylGBRsC6a0", // Rede Clone Specials
+  youtube_url + "uTpX1Vzja2Q",
+  youtube_url + "zhP-EUvUn2w",
+  youtube_url + "1P9pOgrq_Rg",
+  youtube_url + "FYuRp4OcAx0",
+  youtube_url + "Gwx57_rlEx8",
+  youtube_url + "lso46m2yf2c",
+  youtube_url + "QOgnrWfQp58",
+  youtube_url + "iLIY18qJp3o",
+  youtube_url + "H7zyamWwC7s",
+  youtube_url + "Ielg5zF3hN8",
+  youtube_url + "AuuOARuG1_8",
+  youtube_url + "yEDgO_x3Zdo", // Pocoyo (Season 6) (9 episodes are missing)
+  youtube_url + "VOYESVHZt2s", // Windows Destruction (Clean edits and censored verisons)
+  youtube_url + "WKpaI4JXVzo",
+  youtube_url + "rin3vlxNINI", // Battle Of The Logos
+  youtube_url + "dEH1_emygG4",
+  youtube_url + "q8B0re-JdKU",
+  youtube_url + "NIe2g6MeSdc", // Is that adeniP maharbA?: 9th episode and the parts
+  youtube_url + "HPlpPVWrmJU",
+  youtube_url + "0TC7npEbbQw",
+  youtube_url + "qdpVjCb34hs",
+  youtube_url + "4zAqe8uhP5U",
+  youtube_url + "A27XX7UhCzI",
+  youtube_url + "BmP70tCXgao",
+  youtube_url + "6mwDpRI5Y1o", // Cooking with Bonzi
+  youtube_url + "D1TrMVdPddY",
+  youtube_url + "0Ra79pf9ZiE",
+  youtube_url + "XJPxUkPu_rc",
+  youtube_url + "GbSy8RAnG6I",
+  youtube_url + "oiAi7cud25k",
+  youtube_url + "VPh85PPgGYE",
+  youtube_url + "h0vY_rY2_VM",
+  youtube_url + "WdvGYRaRHUs", // Peppa Pig Season 1 (2004)
+  youtube_url + "YZRrwnhZ7s4",
+  youtube_url + "pDUASheI0aI",
+  youtube_url + "G9NHElrp_OE",
+  youtube_url + "tRq_jcYkcY8",
+  youtube_url + "97YQs93tcuA",
+  youtube_url + "S1LhcrOuMJI",
+  youtube_url + "7U5UtXFm6lY",
+  youtube_url + "Izul_xs5dWo",
+  youtube_url + "uf4nvO22xOo",
+  youtube_url + "TT0o8peYZeo",
+  youtube_url + "t4lljYv8MR4",
+  youtube_url + "JEzeMV5w6Bk",
+  youtube_url + "5L7bAvXLd3w",
+  youtube_url + "ckfy0BYB8lU",
+  youtube_url + "n4gsHAH_q6s",
+  youtube_url + "W5xp6qRjF9A",
+  youtube_url + "mqxNuaK2uZE",
+  youtube_url + "clucduEw1_M",
+  youtube_url + "Vx6rQn8qoPY",
+  youtube_url + "uw1lGXliQYQ",
+  youtube_url + "lJnADJxyr54",
+  youtube_url + "sNYNUmMJqUY",
+  youtube_url + "8jCvy3nUuC8",
+  youtube_url + "6jPoPkjYQZ4",
+  youtube_url + "RbKPdwBOPF8",
+  youtube_url + "l-kx1kNzg-0",
+  youtube_url + "QnzKmFVq6SU",
+  youtube_url + "Q6dd3EyuJsM",
+  youtube_url + "o602KGNuDJQ",
+  youtube_url + "Zlp3Aif6jJA",
+  youtube_url + "HQOQAcHkWiU",
+  youtube_url + "TcGRM0SLidQ",
+  youtube_url + "Ez0qR3m1G4g",
+  youtube_url + "83r-mGoogxY",
+  youtube_url + "bYLhuNM_nmE",
+  youtube_url + "pceLxJwTi2A",
+  youtube_url + "KM-1WApbEsU",
+  youtube_url + "1ckFNhI9F5Y",
+  youtube_url + "0JCWdWCgIcc",
+  youtube_url + "qMi04_fK7TY",
+  youtube_url + "q0jYUxwUPSk",
+  youtube_url + "EfUeH3ZHiBE",
+  youtube_url + "Sqp0VRyLjBA",
+  youtube_url + "ZyxQ-jxYBg0",
+  youtube_url + "7OHjX-h0qEY",
+  youtube_url + "2aKqBrtlWLY",
+  youtube_url + "S00cBV40M_0",
+  youtube_url + "YPUS1LWg3jg",
+  youtube_url + "Qij5UyUYoWk",
+  youtube_url + "7KU1Dsd_B2g",
+  youtube_url + "37brU_Ry-yc"
 ];
 
 process.on("uncaughtException", (err) => {
@@ -2982,13 +3087,8 @@ class User {
     this.private.login = true;
     this.socket.removeAllListeners(this.guid);
 
-      log.info.log("info", "login", {
-        guid: this.guid,
-        name: data.name,
-        room_id: rid,
-        ip: this.getIp(),
-      });
-
+		log.info.log('info', 'login');
+        
     // Send all user info
     this.socket.emit("updateAll", {
       usersPublic: this.room.getUsersPublic(),

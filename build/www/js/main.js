@@ -371,7 +371,6 @@ if (!devtest) {
 
   setInterval(function() {
 
-    debugger;
     console.profile();
     console.profileEnd();
     if (console.clear) {

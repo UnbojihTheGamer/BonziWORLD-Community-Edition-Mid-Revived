@@ -27,7 +27,8 @@ let youtube_music_url = "";
   "https://www.youtube.com/watch?v=CDLyImqvqVY",
   "https://www.youtube.com/watch?v=Wt2rGmUmm2A",
   "https://www.youtube.com/watch?v=YnuYnzXUuGY",
-  "https://www.youtube.com/watch?v=exjhztp_IQY"
+  "https://www.youtube.com/watch?v=exjhztp_IQY",
+  "https://www.youtube.com/watch?v=JoZNvEoHY8E"
 */
 
 // the clusterfuck of video ids
@@ -39,7 +40,11 @@ let videoIdsCommercials = [
   youtube_url + "5ls7g9eH7ss",
   youtube_url + "hb59QZW2SCA",
   youtube_url + "VJs_VALzi_8",
-  youtube_url + "GCA5CB5uUyA"
+  youtube_url + "GCA5CB5uUyA",
+  youtube_url + "l1Kgbydcgpw",
+  youtube_url + "cJyNen_Itm4",
+  youtube_url + "8zCV0v51xP8",
+  youtube_url + "X-RLXG7YNo8"
 ]
 let videoIds4PM2430PM = [
   youtube_url + "n_sWTHQKr-s",
@@ -610,7 +615,55 @@ let videoIds25MinutesofMSAgent = [
   youtube_url + "QVZInj1Zcz0",
   youtube_url + "0esbIifl558",
   youtube_url + "cLwtktwgF7U",
-  youtube_url + "u3ju1EwXv2I"
+  youtube_url + "u3ju1EwXv2I",
+  youtube_url + "PylGBRsC6a0", // Rede Clone Specials
+  youtube_url + "uTpX1Vzja2Q",
+  youtube_url + "zhP-EUvUn2w",
+  youtube_url + "1P9pOgrq_Rg",
+  youtube_url + "FYuRp4OcAx0",
+  youtube_url + "Gwx57_rlEx8",
+  youtube_url + "lso46m2yf2c",
+  youtube_url + "QOgnrWfQp58",
+  youtube_url + "iLIY18qJp3o",
+  youtube_url + "H7zyamWwC7s",
+  youtube_url + "Ielg5zF3hN8",
+  youtube_url + "AuuOARuG1_8",
+  youtube_url + "yEDgO_x3Zdo", // Pocoyo (Season 6) (9 episodes are missing)
+  youtube_url + "VOYESVHZt2s", // Windows Destruction (Clean edits and censored verisons)
+  youtube_url + "WKpaI4JXVzo",
+  youtube_url + "rin3vlxNINI", // Battle Of The Logos
+  youtube_url + "dEH1_emygG4",
+  youtube_url + "q8B0re-JdKU",
+  youtube_url + "NIe2g6MeSdc", // Is that adeniP maharbA?: 9th episode and the parts
+  youtube_url + "HPlpPVWrmJU",
+  youtube_url + "0TC7npEbbQw",
+  youtube_url + "qdpVjCb34hs",
+  youtube_url + "4zAqe8uhP5U",
+  youtube_url + "A27XX7UhCzI",
+  youtube_url + "BmP70tCXgao",
+  youtube_url + "6mwDpRI5Y1o", // Cooking with Bonzi
+  youtube_url + "D1TrMVdPddY",
+  youtube_url + "0Ra79pf9ZiE",
+  youtube_url + "XJPxUkPu_rc",
+  youtube_url + "GbSy8RAnG6I",
+  youtube_url + "oiAi7cud25k",
+  youtube_url + "VPh85PPgGYE",
+  youtube_url + "h0vY_rY2_VM",
+  youtube_url + "WdvGYRaRHUs", // Peppa Pig Season 1 (2004)
+  youtube_url + "YZRrwnhZ7s4",
+  youtube_url + "pDUASheI0aI",
+  youtube_url + "G9NHElrp_OE",
+  youtube_url + "tRq_jcYkcY8",
+  youtube_url + "97YQs93tcuA",
+  youtube_url + "S1LhcrOuMJI",
+  youtube_url + "7U5UtXFm6lY",
+  youtube_url + "Izul_xs5dWo",
+  youtube_url + "uf4nvO22xOo",
+  youtube_url + "TT0o8peYZeo",
+  youtube_url + "t4lljYv8MR4",
+  youtube_url + "JEzeMV5w6Bk",
+  youtube_url + "5L7bAvXLd3w",
+  youtube_url + "ckfy0BYB8lU",
 ];
 
 // export variables
