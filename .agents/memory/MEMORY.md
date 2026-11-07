@@ -1,1 +1,2 @@
 - [Legacy dependency compatibility](legacy-dependency-security.md) — retain the firewall-safe form-data resolution and matching legacy Socket.IO protocol when updating packages.
+- [External notification failures](external-notifications.md) — Discord delivery is best-effort and must not take the chat server offline.

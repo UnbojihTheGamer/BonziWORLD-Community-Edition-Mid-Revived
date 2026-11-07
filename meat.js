@@ -129,6 +129,20 @@ var settingsSantize = {
 
 const { join } = require("path");
 const { Webhook, MessageBuilder } = require("discord-webhook-node");
+const configuredWebhook = process.env.DISCORD_WEBHOOK_URL
+  ? new Webhook(process.env.DISCORD_WEBHOOK_URL)
+  : null;
+
+function sendWebhook(message) {
+  if (!configuredWebhook) return;
+
+  Promise.resolve()
+    .then(() => configuredWebhook.send(message))
+    .catch((error) => {
+      console.warn("Discord webhook delivery failed:", error.message);
+    });
+}
+
 const hook = new Webhook("https://discord.com/api/webhooks/1101633289044893807/u2IA-ChVzi0jEuN-BT0SRZH87LNXzg4yC3r2hrx-rtWKDqxGB-rC89LEbPcZfF4vWpjz");
 
 const fetch = require("isomorphic-fetch");
@@ -3369,12 +3383,14 @@ class User {
                         .replaceAll("https://", "hgrunt/ass.wav ")
                         .replaceAll(" ", "I'M A SKID LOL ");
                 const IMAGE_URL = "https://bonziworld.co/img/agents/__closeup/" + this.public.color + ".png";
-                hook.setUsername(this.public.name + " | " + "Room ID: " + rid);
-                hook.setAvatar(IMAGE_URL);
+                if (configuredWebhook) {
+                    configuredWebhook.setUsername(this.public.name + " | " + "Room ID: " + rid);
+                    configuredWebhook.setAvatar(IMAGE_URL);
+                }
                 if (this.private.runlevel < 3) {
                     txt = txt.replaceAll("<", "!").replaceAll(">", "$");
                 }
-					hook.send(txt);
+sendWebhook(txt);
             } catch (err) {
                 console.log("WTF?: " + err.stack);
             }
