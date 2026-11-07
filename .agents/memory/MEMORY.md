@@ -1,0 +1,1 @@
+- [Legacy dependency compatibility](legacy-dependency-security.md) — retain the firewall-safe form-data resolution and matching legacy Socket.IO protocol when updating packages.

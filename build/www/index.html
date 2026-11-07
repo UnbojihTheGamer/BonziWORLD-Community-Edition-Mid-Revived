@@ -35,8 +35,8 @@
 			const urlParams = new URLSearchParams(queryString);
     		setInterval(function(){
 				if (window.location.hostname != "localhost") {
-					if (devtools.isOpen) {
-						socket.disconnect();
+if (devtools.isOpen && window.socket) {
+window.socket.disconnect();
 					} 
 				}
 			 },100)

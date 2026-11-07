@@ -815,7 +815,7 @@ if (isReplit === true) {
 
 exports.beat = function() {
   io.on("connection", function(socket) {
-	 if (!socket.handshake.headers["cf-connecting-ip"] && !Ban.isIn(socket.request.connection.remoteAddress)) return;
+    if (!isReplit && !socket.handshake.headers["cf-connecting-ip"]) return;
 	 new User(socket);
   });
 };

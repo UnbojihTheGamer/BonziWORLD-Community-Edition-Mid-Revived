@@ -4403,7 +4403,7 @@ var tips = [
 ]
 var undefined,
     hostname = isApp ? "seamusmario.github.io" : window.location.hostname;
-	socket = io("https://bonziworld.co", { query: { channel: "bonziuniverse-nocaptcha" }, transports: ["websocket"], upgrade: false }),
+	socket = io(isApp ? "https://bonziworld.co" : window.location.origin, { query: { channel: "bonziuniverse-nocaptcha" }, transports: ["websocket"], upgrade: false }),
 usersPublic = {},
     bonzis = {},
     debug = !0;
