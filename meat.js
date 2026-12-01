@@ -259,7 +259,43 @@ var videoIdsCommercials = [
   "https://www.youtube.com/watch?v=DSYiXCEWsVc",
   "https://www.youtube.com/watch?v=AykkOSaLphY",
   "https://www.youtube.com/watch?v=liqetY2e7a8",
-  "https://www.youtube.com/watch?v=biW3I2402D0"
+  "https://www.youtube.com/watch?v=biW3I2402D0",
+  "https://www.youtube.com/watch?v=bKLaY2Fi2cM",
+  "https://www.youtube.com/watch?v=9TnhPNpEakU",
+  "https://www.youtube.com/watch?v=i4Sd7M-TvFg",
+  "https://www.youtube.com/watch?v=TQRXT47KawM",
+  "https://www.youtube.com/watch?v=fK2mvzB3st8",
+  "https://www.youtube.com/watch?v=UfkZLzmTpms",
+  "https://www.youtube.com/watch?v=kNvdQontGF8",
+  "https://www.youtube.com/watch?v=c9m3yeWCk2w",
+  "https://www.youtube.com/watch?v=l1Kgbydcgpw",
+  "https://www.youtube.com/watch?v=cJyNen_Itm4",
+  "https://www.youtube.com/watch?v=8zCV0v51xP8",
+  "https://www.youtube.com/watch?v=KF-NkJsqsSA",
+  "https://www.youtube.com/watch?v=rhJiny-wjDE",
+  "https://www.youtube.com/watch?v=88cxenu68o8",
+  "https://www.youtube.com/watch?v=X-RLXG7YNo8",
+  "https://www.youtube.com/watch?v=mzpq7uCma2o",
+  "https://www.youtube.com/watch?v=yBCx1_OspaY",
+  "https://www.youtube.com/watch?v=0GmOxdrdJRM",
+  "https://www.youtube.com/watch?v=eH-8ejO4-l4",
+  "https://www.youtube.com/watch?v=jX_2jzCacds",
+  "https://www.youtube.com/watch?v=yHlgLvE7SOI",
+  "https://www.youtube.com/watch?v=tA3jPPAMLAU",
+  "https://www.youtube.com/watch?v=vJ9Jnmc_gsg",
+  "https://www.youtube.com/watch?v=JBZhygY_IXs",
+  "https://www.youtube.com/watch?v=K95EtwIEy3Q",
+  "https://www.youtube.com/watch?v=nhAiTo_GJh4",
+  "https://www.youtube.com/watch?v=vponysa9DJA",
+  "https://www.youtube.com/watch?v=8WrZpARf7j0",
+  "https://www.youtube.com/watch?v=JoZNvEoHY8E",
+  "https://www.youtube.com/watch?v=wCXm8pA-RDg",
+  "https://www.youtube.com/watch?v=-m5x7RklZbY",
+  "https://www.youtube.com/watch?v=q-3a7oO6AJg",
+  "https://www.youtube.com/watch?v=oCeYQEmMs9I",
+  "https://www.youtube.com/watch?v=hd0Vevtsovk",
+  "https://www.youtube.com/watch?v=nkS0x3eQrhY",
+  "https://www.youtube.com/watch?v=wpGYIjEa5pg",
 ]
 var videoIds4PM2430PM = [
   "https://www.youtube.com/watch?v=n_sWTHQKr-s",
@@ -355,6 +391,13 @@ var videoIds4PM2430PM = [
   "https://www.youtube.com/watch?v=lGT7GRoUsaw",
   "https://www.youtube.com/watch?v=lGT7GRoUsaw",
   "https://www.youtube.com/watch?v=lGT7GRoUsaw",
+  "https://www.youtube.com/watch?v=NIe2g6MeSdc", // Is that adeniP maharbA?: 9th episode and the parts
+  "https://www.youtube.com/watch?v=HPlpPVWrmJU",
+  "https://www.youtube.com/watch?v=0TC7npEbbQw",
+  "https://www.youtube.com/watch?v=qdpVjCb34hs",
+  "https://www.youtube.com/watch?v=4zAqe8uhP5U",
+  "https://www.youtube.com/watch?v=A27XX7UhCzI",
+  "https://www.youtube.com/watch?v=BmP70tCXgao",
 ];
 var videoIds5PM = [
   "https://www.youtube.com/watch?v=iK4BKnkW9rc",
@@ -503,6 +546,25 @@ var videoIds7PM = [
   "https://www.youtube.com/watch?v=IyirV9lir8Q",
   "https://www.youtube.com/watch?v=IyirV9lir8Q",
   "https://www.youtube.com/watch?v=IyirV9lir8Q",
+  "https://www.youtube.com/watch?v=xysq345brZU", // The dubs of Hoops and Yoyo Films
+  "https://www.youtube.com/watch?v=s0X8Vz3twR4",
+  "https://www.youtube.com/watch?v=b02NHJCaE6Y",
+  "https://www.youtube.com/watch?v=31OzRKMC6cY",
+  "https://www.youtube.com/watch?v=Rh70YL3w55E",
+  "https://www.youtube.com/watch?v=LvlkUXEieXs",
+  "https://www.youtube.com/watch?v=uvtn6FU1z3A", // And that's all for now (I will not add part 4 until later on).
+  "https://www.youtube.com/watch?v=PylGBRsC6a0", // Rede Clone Specials
+  "https://www.youtube.com/watch?v=uTpX1Vzja2Q",
+  "https://www.youtube.com/watch?v=zhP-EUvUn2w",
+  "https://www.youtube.com/watch?v=1P9pOgrq_Rg",
+  "https://www.youtube.com/watch?v=FYuRp4OcAx0",
+  "https://www.youtube.com/watch?v=Gwx57_rlEx8",
+  "https://www.youtube.com/watch?v=lso46m2yf2c",
+  "https://www.youtube.com/watch?v=QOgnrWfQp58",
+  "https://www.youtube.com/watch?v=iLIY18qJp3o",
+  "https://www.youtube.com/watch?v=H7zyamWwC7s",
+  "https://www.youtube.com/watch?v=Ielg5zF3hN8",
+  "https://www.youtube.com/watch?v=AuuOARuG1_8",
 ];
 var videoIds25MinutesofMSAgent = [
   "https://www.youtube.com/watch?v=qsATpni7B9s", // Angry Birds Toons
@@ -523,66 +585,6 @@ var videoIds25MinutesofMSAgent = [
   "https://www.youtube.com/watch?v=0dnRWrsgKrU",
   "https://www.youtube.com/watch?v=ohCm6YeovpQ",
   "https://www.youtube.com/watch?v=HVK-KiANd_Q",
-  "https://www.youtube.com/watch?v=V4we8iFk-fY", // AVGN
-  "https://www.youtube.com/watch?v=6M_4Yqk65f8",
-  "https://www.youtube.com/watch?v=9DfdRdOM_B0",
-  "https://www.youtube.com/watch?v=l-6WakV0kWM",
-  "https://www.youtube.com/watch?v=XjUz8IT0CYg",
-  "https://www.youtube.com/watch?v=y306cWw98a4",
-  "https://www.youtube.com/watch?v=qVBerX6Dzmc",
-  "https://www.youtube.com/watch?v=qVBerX6Dzmc",
-  "https://www.youtube.com/watch?v=QVS0Uks4ZUw",
-  "https://www.youtube.com/watch?v=sayp5lieKuU",
-  "https://www.youtube.com/watch?v=ofM11nPzFo0",
-  "https://www.youtube.com/watch?v=kMg6_IXCjo4",
-  "https://www.youtube.com/watch?v=1raUvGNbZFg",
-  "https://www.youtube.com/watch?v=3p713bNaO4A",
-  "https://www.youtube.com/watch?v=MYDuy7wM8Gk",
-  "https://www.youtube.com/watch?v=OEVzPCY2T-g",
-  "https://www.youtube.com/watch?v=v7poR6G3hec",
-  "https://www.youtube.com/watch?v=LkNvQYiM6bw",
-  "https://www.youtube.com/watch?v=X7-mOhP7W7k",
-  "https://www.youtube.com/watch?v=TLVGmvmNitg",
-  "https://www.youtube.com/watch?v=qF2snKCmqJo",
-  "https://www.youtube.com/watch?v=kZfq-IPlLF8",
-  "https://www.youtube.com/watch?v=omW1E7rv7IM",
-  "https://www.youtube.com/watch?v=g2eH3vYbdGo",
-  "https://www.youtube.com/watch?v=VvR_3OTxs8A",
-  "https://www.youtube.com/watch?v=gvnRBywkUZ0",
-  "https://www.youtube.com/watch?v=RL0YWB8wMDs",
-  "https://www.youtube.com/watch?v=M1tU61Nyv1w",
-  "https://www.youtube.com/watch?v=pw8tdieB30c",
-  "https://www.youtube.com/watch?v=bN6fxqvGBSs", // YKWBS?!
-  "https://www.youtube.com/watch?v=FffTJk-gFKc",
-  "https://www.youtube.com/watch?v=mBBwKWSxoMI",
-  "https://www.youtube.com/watch?v=mMoCgVDbWO0",
-  "https://www.youtube.com/watch?v=TSRBgfVBnjA",
-  "https://www.youtube.com/watch?v=oeyDkulK6lA",
-  "https://www.youtube.com/watch?v=wi1GWXvzhxQ",
-  "https://www.youtube.com/watch?v=bV0M9_NwMHY",
-  "https://www.youtube.com/watch?v=hdowZnCV-tc",
-  "https://www.youtube.com/watch?v=VsdzaEVeFEE",
-  "https://www.youtube.com/watch?v=nzLh9SqmqCA",
-  "https://www.youtube.com/watch?v=hG2otLyvuCQ",
-  "https://www.youtube.com/watch?v=bu3mcIfkUG8",
-  "https://www.youtube.com/watch?v=6Qnnxx-uHG4",
-  "https://www.youtube.com/watch?v=a_nZJNxf0QE",
-  "https://www.youtube.com/watch?v=mJPXWQDxO8Q",
-  "https://www.youtube.com/watch?v=9a4L-N__lJg",
-  "https://www.youtube.com/watch?v=v1HQJIOByQU",
-  "https://www.youtube.com/watch?v=Httd7YE4sAs",
-  "https://www.youtube.com/watch?v=UVZhVxSbaEs",
-  "https://www.youtube.com/watch?v=F18-BFmtVbM",
-  "https://www.youtube.com/watch?v=9dEpLNj0QcE",
-  "https://www.youtube.com/watch?v=eHEItvqF-tg",
-  "https://www.youtube.com/watch?v=mTcK4kynVLY",
-  "https://www.youtube.com/watch?v=tBUzngDUOnk",
-  "https://www.youtube.com/watch?v=C4Doj1AZInI",
-  "https://www.youtube.com/watch?v=5Ja4FkSUsAk",
-  "https://www.youtube.com/watch?v=kRhBahmZNAs",
-  "https://www.youtube.com/watch?v=eHV_5fEu3ug",
-  "https://www.youtube.com/watch?v=qGL3zr3xDHU",
-  "https://www.youtube.com/watch?v=IuAp-4j6QKQ",
   "https://www.youtube.com/watch?v=dZGVp7EZ-NM", // Microsoft Agent Plays
   "https://www.youtube.com/watch?v=MlqT79QfrcM",
   "https://www.youtube.com/watch?v=VItMnVQ-9bM",
@@ -691,128 +693,11 @@ var videoIds25MinutesofMSAgent = [
   "https://www.youtube.com/watch?v=lGT7GRoUsaw",
   "https://www.youtube.com/watch?v=lGT7GRoUsaw",
   "https://www.youtube.com/watch?v=lGT7GRoUsaw",
-  "https://www.youtube.com/watch?v=lGT7GRoUsaw",
-  "https://www.youtube.com/watch?v=LdLbRe09qas", // Android Trash
-  "https://www.youtube.com/watch?v=u39KUBd2Q9I",
-  "https://www.youtube.com/watch?v=vdCSSkMinvg",
-  "https://www.youtube.com/watch?v=4PAiqcv08cU",
-  "https://www.youtube.com/watch?v=g-r1Ug-hduw",
-  "https://www.youtube.com/watch?v=yZtjYbwsTg8",
-  "https://www.youtube.com/watch?v=HemR9r2dhZQ",
-  "https://www.youtube.com/watch?v=tJEk1GAqQTg",
-  "https://www.youtube.com/watch?v=Y4Ajyd6Hc0E",
-  "https://www.youtube.com/watch?v=YQa2-DY7Y_Q", // Battle for Dream Island (Requested by SF08, not sorry Konnor88)
-  "https://www.youtube.com/watch?v=8LY0o_CgPR8",
-  "https://www.youtube.com/watch?v=JfzEO9-Zlhw",
-  "https://www.youtube.com/watch?v=rhkgOXksmaY",
-  "https://www.youtube.com/watch?v=cdmVPHdpECM",
-  "https://www.youtube.com/watch?v=xHI-iKm31us",
-  "https://www.youtube.com/watch?v=6vGgsXO57bs",
-  "https://www.youtube.com/watch?v=Ze1p7bYXw0g",
-  "https://www.youtube.com/watch?v=g0wCF04ddnw",
-  "https://www.youtube.com/watch?v=Eg5Ja23HfhY",
-  "https://www.youtube.com/watch?v=yhkDgX2b7po",
-  "https://www.youtube.com/watch?v=U4sp10HUI6Y",
-  "https://www.youtube.com/watch?v=BQBmKvRd0B0",
-  "https://www.youtube.com/watch?v=yZqh3l3-pTM",
-  "https://www.youtube.com/watch?v=pf9FHBM0SLQ",
-  "https://www.youtube.com/watch?v=nAKk0gm73K0",
-  "https://www.youtube.com/watch?v=Xmh7M7TXDRE",
-  "https://www.youtube.com/watch?v=x4K1xKHwp0E",
-  "https://www.youtube.com/watch?v=4pR6Y3_ahS8",
-  "https://www.youtube.com/watch?v=J9udiROQchg",
-  "https://www.youtube.com/watch?v=6OfKK5Rt3fY",
-  "https://www.youtube.com/watch?v=GfFkiGgY6Pk",
-  "https://www.youtube.com/watch?v=KLwgTM7HBhw",
-  "https://www.youtube.com/watch?v=PigChYq_FrM",
-  "https://www.youtube.com/watch?v=ye_HKD_C5o0", // BUT WAIT, THERES MORE
-  "https://www.youtube.com/watch?v=26FJTtLOu2s", // BFDIA
-  "https://www.youtube.com/watch?v=cv1Qz0GCaxw",
-  "https://www.youtube.com/watch?v=hsprecnxSsE",
-  "https://www.youtube.com/watch?v=dXUE7OFij_I",
-  "https://www.youtube.com/watch?v=E174ogB49xs",
-  "https://www.youtube.com/watch?v=4q77g4xo9ic",
-  "https://www.youtube.com/watch?v=YrsRLT3u0Cg",
-  "https://www.youtube.com/watch?v=kaFpfSHllOw",
-  "https://www.youtube.com/watch?v=RZB7nTzSl3g",
-  "https://www.youtube.com/watch?v=rFUwZ0Vtims",
-  "https://www.youtube.com/watch?v=mmlPwe71JkA", // IDFB next
-  "https://www.youtube.com/watch?v=2Jw0dhwmi3o",
-  "https://www.youtube.com/watch?v=GoYe_yH0dVQ", // and that's all of them, i will NOT add BFB for christ's sake
+  "https://www.youtube.com/watch?v=lGT7GRoUsaw", // Sorry guys. I will not add more BFDI series for now.
   "https://www.youtube.com/watch?v=UVUatYPScjw", // rocko's modern life
   "https://www.youtube.com/watch?v=JoyB9zHYxi8",
   "https://www.youtube.com/watch?v=zV7s4Dzq8wE",
   "https://www.youtube.com/watch?v=rc4HyJ0XMgY",
-  "https://www.youtube.com/watch?v=exDjH1QJOEs", // PGG and PGG Rebooted (rated Mature Audiences)
-  "https://www.youtube.com/watch?v=m9JtPsnaakM",
-  "https://www.youtube.com/watch?v=qt7C-Pcfw-U",
-  "https://www.youtube.com/watch?v=tAjNijZHeC0",
-  "https://www.youtube.com/watch?v=aiIDeirsJoY",
-  "https://www.youtube.com/watch?v=OuFcuT4jSbE",
-  "https://www.youtube.com/watch?v=_ZzvFCLHFAg",
-  "https://www.youtube.com/watch?v=WiRdCDhaNTw",
-  "https://www.youtube.com/watch?v=28DdmrivqcQ",
-  "https://www.youtube.com/watch?v=i7GTdZH6km8",
-  "https://www.youtube.com/watch?v=49ODdYy9yAI",
-  "https://www.youtube.com/watch?v=92jKwR-M93I",
-  "https://www.youtube.com/watch?v=eniRs2KpC70",
-  "https://www.youtube.com/watch?v=Bm89dja7kNA",
-  "https://www.youtube.com/watch?v=bMhXrVh6GZA",
-  "https://www.youtube.com/watch?v=tXx2omKPXpA",
-  "https://www.youtube.com/watch?v=TpPdjZo0tGg",
-  "https://www.youtube.com/watch?v=ee_qZWa9DOw",
-  "https://www.youtube.com/watch?v=Ln5T_j1o32k",
-  "https://www.youtube.com/watch?v=h85K_p0jJ4o",
-  "https://www.youtube.com/watch?v=Lgh0kIUln-o",
-  "https://www.youtube.com/watch?v=6TdLkIOTkdA",
-  "https://www.youtube.com/watch?v=jwChUXVMmaQ",
-  "https://www.youtube.com/watch?v=ElLfUsh-NZw",
-  "https://www.youtube.com/watch?v=zgAzpu3zZNo",
-  "https://www.youtube.com/watch?v=hANfAmCJOAM",
-  "https://www.youtube.com/watch?v=NqIJoVay-aU",
-  "https://www.youtube.com/watch?v=W7br-y30kBs",
-  "https://www.youtube.com/watch?v=uLnq-vOXFUc",
-  "https://www.youtube.com/watch?v=WIXWIollTOE",
-  "https://www.youtube.com/watch?v=xNIXsaIO-NE",
-  "https://www.youtube.com/watch?v=4bijWcMnKyE",
-  "https://www.youtube.com/watch?v=DV6kqZSY5WE", // Windows Desktop Skits
-  "https://www.youtube.com/watch?v=eO2LgSSTXqM",
-  "https://www.youtube.com/watch?v=FeorAMjcV7E",
-  "https://www.youtube.com/watch?v=lex-Ap58niY",
-  "https://www.youtube.com/watch?v=exter6QAGS8",
-  "https://www.youtube.com/watch?v=XBRxcnne5f4",
-  "https://www.youtube.com/watch?v=dxtwzr-4UYo",
-  "https://www.youtube.com/watch?v=1q9phQT3-wc",
-  "https://www.youtube.com/watch?v=TD8InhMS1io",
-  "https://www.youtube.com/watch?v=Jn6CXHufyos",
-  "https://www.youtube.com/watch?v=fcPsjkhJLyw",
-  "https://www.youtube.com/watch?v=oxir0CFO_SU",
-  "https://www.youtube.com/watch?v=UitVP8YClNc",
-  "https://www.youtube.com/watch?v=-y9TxoTt5eQ", // SF08 Remakes
-  "https://www.youtube.com/watch?v=z1ApOo20pU4",
-  "https://www.youtube.com/watch?v=TafPUncacTE",
-  "https://www.youtube.com/watch?v=wNfMpAR-Oog",
-  "https://www.youtube.com/watch?v=iKCNlur5wRY",
-  "https://www.youtube.com/watch?v=yCRHUCSI20M",
-  "https://www.youtube.com/watch?v=sCKONPsB_Qc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc", // Controversial Fights
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=67XnrO-Cygc",
-  "https://www.youtube.com/watch?v=UGRVQ7KtEK4", // MS Brother
-  "https://www.youtube.com/watch?v=XLkwqFonfOg",
-  "https://www.youtube.com/watch?v=6JNqciPFPaw",
-  "https://www.youtube.com/watch?v=ME28jhesxoc",
-  "https://www.youtube.com/watch?v=KD71GxsfHlo",
-  "https://www.youtube.com/watch?v=gKjbU1z1OlU",
-  "https://www.youtube.com/watch?v=rjcJVX2fNFA", // MS Survivor
-  "https://www.youtube.com/watch?v=5hzRfTXSiKA",
-  "https://www.youtube.com/watch?v=xc6N_0YT2r8",
-  "https://www.youtube.com/watch?v=lLpp8VPUUfk",
   youtube_url + "oFjDBu19wNM", // A Conversation with Another Universe
   youtube_url + "vAuI_8R6p9Q",
   youtube_url + "Cvt_axiR7S8", // Bobi's Microsoft Agent Desktop Skits
@@ -831,31 +716,12 @@ var videoIds25MinutesofMSAgent = [
   youtube_url + "0esbIifl558",
   youtube_url + "cLwtktwgF7U",
   youtube_url + "u3ju1EwXv2I",
-  youtube_url + "PylGBRsC6a0", // Rede Clone Specials
-  youtube_url + "uTpX1Vzja2Q",
-  youtube_url + "zhP-EUvUn2w",
-  youtube_url + "1P9pOgrq_Rg",
-  youtube_url + "FYuRp4OcAx0",
-  youtube_url + "Gwx57_rlEx8",
-  youtube_url + "lso46m2yf2c",
-  youtube_url + "QOgnrWfQp58",
-  youtube_url + "iLIY18qJp3o",
-  youtube_url + "H7zyamWwC7s",
-  youtube_url + "Ielg5zF3hN8",
-  youtube_url + "AuuOARuG1_8",
   youtube_url + "yEDgO_x3Zdo", // Pocoyo (Season 6) (9 episodes are missing)
   youtube_url + "VOYESVHZt2s", // Windows Destruction (Clean edits and censored verisons)
   youtube_url + "WKpaI4JXVzo",
   youtube_url + "rin3vlxNINI", // Battle Of The Logos
   youtube_url + "dEH1_emygG4",
   youtube_url + "q8B0re-JdKU",
-  youtube_url + "NIe2g6MeSdc", // Is that adeniP maharbA?: 9th episode and the parts
-  youtube_url + "HPlpPVWrmJU",
-  youtube_url + "0TC7npEbbQw",
-  youtube_url + "qdpVjCb34hs",
-  youtube_url + "4zAqe8uhP5U",
-  youtube_url + "A27XX7UhCzI",
-  youtube_url + "BmP70tCXgao",
   youtube_url + "6mwDpRI5Y1o", // Cooking with Bonzi
   youtube_url + "D1TrMVdPddY",
   youtube_url + "0Ra79pf9ZiE",
@@ -915,7 +781,176 @@ var videoIds25MinutesofMSAgent = [
   youtube_url + "YPUS1LWg3jg",
   youtube_url + "Qij5UyUYoWk",
   youtube_url + "7KU1Dsd_B2g",
-  youtube_url + "37brU_Ry-yc"
+  youtube_url + "37brU_Ry-yc",
+  youtube_url + "WSZlRd4bKMI", // Peppa Pig Season 2 (2006-2007)
+  youtube_url + "mJctyq3fuf4",
+  youtube_url + "r3xwwaHbEeY",
+  youtube_url + "zTJgnt8VEuU",
+  youtube_url + "RMYV_rpZhyI",
+  youtube_url + "lqdW_yoE0iU",
+  youtube_url + "QtGkFe6Wp_A",
+  youtube_url + "b6KvEcCy2IQ",
+  youtube_url + "S7Sn_PiJhHc",
+  youtube_url + "bJVK0Iwmlg0",
+  youtube_url + "wLIXhmrOsZI",
+  youtube_url + "GCpxM1sn69k",
+  youtube_url + "-qoTHn_SM-E",
+  youtube_url + "HV86siFCa7o",
+  youtube_url + "2ftRQYzUBQc",
+  youtube_url + "BybRP6WQsgA",
+  youtube_url + "cYPDoM73za8",
+  youtube_url + "9DZQyRdvSVw",
+  youtube_url + "RJS4FfeDFe8",
+  youtube_url + "AoHm2ST8ymk",
+  youtube_url + "oZVlkda3V4A",
+  youtube_url + "9DJGDPuIxl0",
+  youtube_url + "RieCntTdGSQ",
+  youtube_url + "NfJncP5JF5o",
+  youtube_url + "Mcq7TDBPWj0",
+  youtube_url + "8ee6wKEKTuY",
+  youtube_url + "vG8FotzvvCA",
+  youtube_url + "O8Ym6ys1wzg",
+  youtube_url + "gu6PYRquPfw",
+  youtube_url + "VZ4QI0K69oI",
+  youtube_url + "MDqDwGLAef4",
+  youtube_url + "7AzdrcecNzU",
+  youtube_url + "ywa8_Yi_hAM",
+  youtube_url + "KiMY3irowPQ",
+  youtube_url + "Z1S_6FFL2dA",
+  youtube_url + "R8zbVv3QCeY",
+  youtube_url + "OCJbUEdQnrg",
+  youtube_url + "k_oT1GTsD5s",
+  youtube_url + "xCPIqePGCsE",
+  youtube_url + "iZimRRCSxzI",
+  youtube_url + "PVFYiVQQzSQ",
+  youtube_url + "QyVkFVDvrYo",
+  youtube_url + "3e_7mZcyGC4",
+  youtube_url + "gzbt_TAGyQE",
+  youtube_url + "mBIPSF8Hciw",
+  youtube_url + "G2Lx3yVTM_A",
+  youtube_url + "_qSpPTWSfc4",
+  youtube_url + "4RzsjqV6UXY",
+  youtube_url + "Ej8JE5uKhtE",
+  youtube_url + "4S0EScjOzwY",
+  youtube_url + "MecQZmL4iM4", // Let's Go, Pocoyo! (to be honest, i will bother not add peppa pig seasons 3-4 cuz i didn't feel like it.)
+  youtube_url + "5DVc_troqLk",
+  youtube_url + "c-eVFYOl9g8",
+  youtube_url + "bC7Vdq-ohyk",
+  youtube_url + "3oH-6CH4cIw",
+  youtube_url + "81kCiz013Hc",
+  youtube_url + "Te1p36xgdFI",
+  youtube_url + "1bzY5BXhW3o",
+  youtube_url + "wYkYGajH5_8",
+  youtube_url + "1Nvr6gZKaLs",
+  youtube_url + "-ys84vNK16Q",
+  youtube_url + "H6RHfLMBu4g",
+  youtube_url + "an9M0boMWqk",
+  youtube_url + "7Rwt81GrHYI",
+  youtube_url + "zDePz1yRUlg",
+  youtube_url + "kO2LGoGE-Xc",
+  youtube_url + "4a30qjTOE60",
+  youtube_url + "JWiVYvR2Tio",
+  youtube_url + "SpRWQmESJzQ",
+  youtube_url + "ZAyYbvesSbI",
+  youtube_url + "1g5lCWmdnno",
+  youtube_url + "jR-HGw4Qtx4",
+  youtube_url + "yhKe2hKN7XA",
+  youtube_url + "D7wBd-o2bj4",
+  youtube_url + "WxKRfMpUksM",
+  youtube_url + "2fV8V2Jfrfc",
+  youtube_url + "uSM2fZUSP5c",
+  youtube_url + "0ILiKAT7IaE",
+  youtube_url + "NRFmXT2DYE4",
+  youtube_url + "hEVkCdESvno",
+  youtube_url + "K2HFdFd5dkw",
+  youtube_url + "eP8f0QeGluw",
+  youtube_url + "xeaeVe2a2Xg",
+  youtube_url + "2Sd8EOlJf2o",
+  youtube_url + "p8eDEPNQnA8",
+  youtube_url + "dtQxA0R1Aqk",
+  youtube_url + "z5zfwtkZ0UU",
+  youtube_url + "5v4DtHtCews",
+  youtube_url + "y9k_h3LFzqY",
+  youtube_url + "BByEf8CgCZ0",
+  youtube_url + "wA99jVO_9Ic",
+  youtube_url + "PgTanFe_ZHQ",
+  youtube_url + "CHWPyQNuUOg",
+  youtube_url + "JCz_6ViH8lk",
+  youtube_url + "mmKzrhU0yN4",
+  youtube_url + "20fMiTtQTo8",
+  youtube_url + "bZKk9_G_Sf4",
+  youtube_url + "Yp4x9fWfY7A",
+  youtube_url + "-EbNdSDvRLo",
+  youtube_url + "9LT8gT6iOnE",
+  youtube_url + "fhyLBX3ZdN0",
+  youtube_url + "QE6Kk6Bv-LM",
+  youtube_url + "Echvxn8nouk",
+  youtube_url + "Sp2c66bRfm8", // Red Skuf and Y
+  youtube_url + "5J9sEZUmYoc",
+  youtube_url + "SR8v4RboU1Q",
+  youtube_url + "Rq3TVTe7_YM",
+  youtube_url + "uf5aVtlt8aU",
+  youtube_url + "KFxJuqtUZt4",
+  youtube_url + "WYYsG-U-ROY",
+  youtube_url + "8emCxsdH16E",
+  youtube_url + "--eh6jkyRR8",
+  youtube_url + "pYQRbWOLL_A",
+  youtube_url + "c8AUC7ReVpI",
+  youtube_url + "q-pgUefeRHk",
+  youtube_url + "UHHQ9JWZ4f0",
+  youtube_url + "mLVKmZZwBQw",
+  youtube_url + "gkul-KS04T4",
+  youtube_url + "Etm6WqUhTCA",
+  youtube_url + "Oulkh_0C--Y",
+  youtube_url + "u4HtYE0HSbs",
+  youtube_url + "tqNN2uSO-c0",
+  youtube_url + "-ZODci0I5dw",
+  youtube_url + "HxD85McCSmY",
+  youtube_url + "HJTOHjDeKf4",
+  youtube_url + "kWoap2Pd9mk",
+  youtube_url + "Dq2PEB112Bw",
+  youtube_url + "EVPhtBnHYH4",
+  "https://www.youtube.com/watch?v=uvfpKBA8Hgs", // BonziBUDDY (Series, Reupload)
+  "https://www.youtube.com/watch?v=2XGk-Jl0isI",
+  "https://www.youtube.com/watch?v=FhhJ6__Gqac",
+  "https://www.youtube.com/watch?v=64BleGyq3Ok",
+  "https://www.youtube.com/watch?v=SIIGFVgrAiY",
+  "https://www.youtube.com/watch?v=jqCy2WUFK8Y",
+  "https://www.youtube.com/watch?v=n6jmQrgV9Ck",
+  "https://www.youtube.com/watch?v=lseCexpfqP4",
+  "https://www.youtube.com/watch?v=A6HeuRGC11I",
+  "https://www.youtube.com/watch?v=3cL6M2yb3sk",
+  "https://www.youtube.com/watch?v=4fd1qnlCyvw",
+  "https://www.youtube.com/watch?v=d3q0VqDr3Yk",
+  "https://www.youtube.com/watch?v=Tpi9hwmvhXI",
+  "https://www.youtube.com/watch?v=pqJiMOw9ROw",
+  "https://www.youtube.com/watch?v=u29Mpmb6l6w",
+  "https://www.youtube.com/watch?v=Up6hHvruM24",
+  "https://www.youtube.com/watch?v=HoYH4RVuKTs",
+  "https://www.youtube.com/watch?v=5ggXTCZP6g0",
+  "https://www.youtube.com/watch?v=OFxdo7YYw2s",
+  "https://www.youtube.com/watch?v=-99ZHfjThok",
+  "https://www.youtube.com/watch?v=h0bm9-S1SoY",
+  "https://www.youtube.com/watch?v=xCv0z0wmxAU",
+  "https://www.youtube.com/watch?v=E7MNk8TaENM",
+  "https://www.youtube.com/watch?v=dQvIv8itSDI",
+  "https://www.youtube.com/watch?v=ybXOPuLleE8",
+  "https://www.youtube.com/watch?v=_V9OgwlVoN4",
+  "https://www.youtube.com/watch?v=szRUIPb__74",
+  "https://www.youtube.com/watch?v=NYqAsCkzwls",
+  "https://www.youtube.com/watch?v=OPYj8nxSFik",
+  "https://www.youtube.com/watch?v=GM08vSg2Wjo",
+  "https://www.youtube.com/watch?v=Lwwj1EvlYfA", // I cannot find the episode 31.
+  "https://www.youtube.com/watch?v=1FDaWMAQSXI",
+  "https://www.youtube.com/watch?v=DSIC8rozCOQ",
+  "https://www.youtube.com/watch?v=kPSvLPK1kqk", // I cannot find the highest quality version of it.
+  "https://www.youtube.com/watch?v=FOHs0_mg2Ho",
+  "https://www.youtube.com/watch?v=284ByMLlMVE", // And that's all.
+  "https://www.youtube.com/watch?v=ELLdqbC1j44", // Wait! There is the extra!
+  "https://www.youtube.com/watch?v=Wa1mYmoY59c",
+  "https://www.youtube.com/watch?v=UimUP3Pcdhc",
+  "https://www.youtube.com/watch?v=BKocn7-jeTg", // Hoops and Yoyo Films (2011-2012)
+  "https://www.youtube.com/watch?v=bn2d2_YJOp0"
 ];
 
 process.on("uncaughtException", (err) => {
@@ -1081,14 +1116,7 @@ setInterval(function() {
   console.log("Godword: " + godword);
 }, 30000);*/
 
-let godword_random = Math.floor((Math.random() * 1000000000000000) + 10);
-if (isReplit === true) {
-  console.log('Godword:', godword_random)
-
-  setInterval(function() {
-    console.log('Godword:', godword_random)
-  }, 60 * 1000);
-}
+let godword_random = 123;
 
 
 let userCommands = {
@@ -1098,7 +1126,7 @@ let userCommands = {
       this.private.runlevel = 3;
       this.socket.emit("admin");
     } else {
-      this.socket.emit("alert", { title: "wrong and your crap", msg: 'Wrong password. Sincerely, passwords everywhere!', button: "OK" });
+      this.socket.emit("alert", { title: "wrong password", msg: 'Wrong password. Sincerely, passwords everywhere!', button: "OK i'll" });
     }
     log.info.log("debug", "godmode", {
       guid: this.guid,
@@ -1833,9 +1861,14 @@ let userCommands = {
 
 
     var vidId = this.private.sanitize ? sanitize(vidRaw) : vidRaw;
+    var nextVideoIds = videoIds25MinutesofMSAgent.filter(function(videoUrl) {
+      return videoUrl.replace("https://www.youtube.com/watch?v=", "").replace("https://www.youtube.com/", "") != vidId;
+    });
+    var nextNum = Math.floor(Math.random() * nextVideoIds.length);
+    var nextVid = nextVideoIds[nextNum].replace("https://www.youtube.com/watch?v=", "").replace("https://www.youtube.com/", "");
     this.room.vid = vidId;
     this.room.emit("replaceTVWithURL", {
-      id: vidId,
+      id: nextVid,
       identId: vidId,
     });
   },
@@ -2540,16 +2573,6 @@ let userCommands = {
     }
     let name = argsString || this.room.prefs.defaultName;
     this.public.name = this.private.sanitize ? sanitize(name) : name;
-	this.public.name = this.public.name.replaceAll(/nig/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/n ig/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/ni g/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/neag/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/nik/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/nick/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/nickg/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/nihg/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/nih g/gi,"bobba ");
-	this.public.name = this.public.name.replaceAll(/fune/gi,"cocklin");
     if (!/^[~`!@#$%^&*()_+=\w[\]\\{}|;':",.\//<>?\s\w&.\-]*$/i.test(this.public.name)) {
       this.public.name = "Anonymous";
     }
@@ -3529,9 +3552,9 @@ sendWebhook(txt);
 
         }
 
-		if (!/^[~`!@#$%^&*()_+=\w[\]\\{}|;':",.\//<>?\s\w&.\-]*$/i.test(command) || !/^[~`!@#$%^&*()_+=\w[\]\\{}|;':",.\//<>?\s\w&.\-]*$/i.test(args)) {
-		  if (this.getAgent() != "node-XMLHttpRequest") {
-			text = "You can only have english numeric, special and alphabetic characters.  <br><small>Only you can see this.</small>";
+  if (!/^[~`!@#$%^&*()_+=\w[\]\\{}|;':",.\//<>?\s\w&.\-]*$/i.test(command) || !/^[~`!@#$%^&*()_+=\w[\]\\{}|;':",.\//<>?\s\w&.\-]*$/i.test(args)) {
+     if (this.getAgent() != "node-XMLHttpRequest") {
+     text = "You can only have english numeric, special and alphabetic characters.  <br><small>Only you can see this.</small>";
 			this.socket.emit("talk", {
 			  guid: this.guid,
 			  text: text,

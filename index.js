@@ -60,7 +60,6 @@ const rateLimiter = new RateLimiterMemory({
 
 
 app.use((req, res, next) => {
-	console.log("user connected: "+req.ip)
 	if (!req.ip.match(/172./gi) && !req.ip.match(/162./gi)) {
 		res.status(403).send('no.');
 		return;

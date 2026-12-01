@@ -1326,8 +1326,19 @@ var _createClass = (function () {
                         this.runSingleEvent([
                             { type: "text", text: "According to all known laws" },
                             { type: "anim", anim: "praise_fwd", ticks: 25 },
-                            { type: "text", text: "I am an memer who likes BonziBUDDY because of daddy jowtel." },
-                            { type: "idle" },
+                            { type: "text", text: "of aviation," },
+                            { type: "text", text: "there is no way a bee" },                                  { type: "text", text: "should be able to fly." },                                 { type: "text", text: "Its wings are too small to get" },
+          { type: "text", text: "its fat little body off the ground." },
+          { type: "text", text: "The bee, of course, flies anyway" },
+                            { type: "text", text: "because bees don't care" },                                { type: "text", text: "what humans think is impossible." },
+                            { type: "text", text: "Yellow, black. Yellow, black." },
+                            { type: "text", text: "Yellow, black. Yellow, black." },
+                            { type: "text", text: "Ooh, black and yellow!" },
+                            { type: "text", text: "Nah" },
+                            { type: "anim", anim: "praise_back", ticks: 25 },
+                            { type: "text", text: "I'm not doing the whole thing." },
+                            { type: "text", text: "..." },
+                            { type: "text", text: "Screw this!" },
                         ]);
                     },
                 },
@@ -1338,7 +1349,7 @@ var _createClass = (function () {
                             {
                                 type: "text",
                                 text:
-                                    "What the fuck did you just fucking say about me, you little asshole? I'll have you know I graduated top of my class in the black hats, and I've been involved in numerous secret raids on user's PC's, and I have over 300 confirmed PC destructions. I am trained in JS warfare and I'm the top hacker in the entire Anonymous forces. You are nothing to me but just another target. I will hack you the fuck out with precision the likes of which has never been seen before on this game, mark my fucking words. You think you can get away with saying that shit to me over BonziWORLD? Think again, fucker. As we speak I am contacting my secret network of hackers across the server and your IP is being traced right now so you better prepare for the storm, maggot. The storm that wipes out the pathetic little thing you call your PC. You're fucking dead, kid. I can be anywhere, anytime, and I can ban you in over seven hundred ways, and that's just with inspect element. Not only am I extensively trained in javascript commands, but I have access to the entire core of the BonziWORLD source code and I will use it to its full extent to wipe your miserable ass off the face of the game, you little shit. If only you could have known what unholy retribution your little clever asshole command was about to bring down upon you, maybe you would have held your fucking tongue. But you couldn't, you didn't, and now you're paying the price, you goddamn asshole. I will hack fury all over you and you will be instant banned. You're a fucking asshole, kiddo.",
+                                    "What the fuck did you just fucking say about me, you little bitch? I'll have you know I graduated top of my class in the black hats, and I've been involved in numerous secret raids on user's PC's, and I have over 300 confirmed PC destructions. I am trained in JS warfare and I'm the top hacker in the entire Anonymous forces. You are nothing to me but just another target. I will hack you the fuck out with precision the likes of which has never been seen before on this game, mark my fucking words. You think you can get away with saying that shit to me over BonziWORLD? Think again, fucker. As we speak I am contacting my secret network of hackers across the server and your IP is being traced right now so you better prepare for the storm, maggot. The storm that wipes out the pathetic little thing you call your PC. You're fucking dead, kid. I can be anywhere, anytime, and I can ban you in over seven hundred ways, and that's just with inspect element. Not only am I extensively trained in javascript commands, but I have access to the entire core of the BonziWORLD source code and I will use it to its full extent to wipe your miserable ass off the face of the game, you little shit. If only you could have known what unholy retribution your little clever asshole command was about to bring down upon you, maybe you would have held your fucking tongue. But you couldn't, you didn't, and now you're paying the price, you goddamn asshole. I will hack fury all over you and you will be instant banned. You're a fucking asshole!",
                             },
                         ]);
                     },

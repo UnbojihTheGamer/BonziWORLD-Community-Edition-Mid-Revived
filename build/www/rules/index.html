@@ -28,12 +28,16 @@
 	<script src="../js/lib/clippy.min.js"></script>
 	
 	<script type="text/javascript">
-		clippy.load('Clippy', function(agent) {
+		clippy.load('Bonzi', function(agent) {
 			// Do anything with the loaded agent
 			agent.show();
+			agent.play('Sad');
+			agent.speak('Sorry, there is no rules for now.');
+			agent.speak('You will only get banned from accessing this server if you are on the Type 3 enemy list.')
+			agent.speak('You might get kicked if you dank some of the admins off, or if you\'re just generally annoying.')
 			agent.play('Explain');
-			agent.gestureAt(-200,0);
-			agent.speak('There is no rules for now.');
+			agent.speak('If you want to break the rules by your own way, you can actually visit IUS\'s BonziWORLD FE server, but remember, it will log your computer specs automatically!')
+			agent.play('Pleased')
 		});
 	</script>
 </head>

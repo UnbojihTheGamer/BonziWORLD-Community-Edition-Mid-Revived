@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<script>
+<!-- <script>
 
 			if (window.parent === window) { 
 				window.location.href = "https://bonziworld.co/";
 			}
 			
-</script>			
+</script> -->	
 <html>
     <head>
         <title>BonziWORLD</title>
@@ -13,57 +13,6 @@
         <meta content="" />
         <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>              
         <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-        <script>
-          const queryString = window.location.search;
-          const urlParams = new URLSearchParams(queryString);
-          
-          const devtest = window.location.hostname == "localhost"
-          if (!devtest) {
-            document.onkeydown = function(e) {
-              if(event.keyCode == 123) {
-                 return false;
-              }
-              if(e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) {
-                socket.disconnect()
-                document.getElementById('page_consoledisabled').style.display = "block";
-                 return false;
-              }
-              if(e.ctrlKey && e.shiftKey && e.keyCode == 'C'.charCodeAt(0)) {
-                 return false;
-              }
-              if(e.ctrlKey && e.shiftKey && e.keyCode == 'F'.charCodeAt(0)) {
-                socket.disconnect()
-                document.getElementById('page_secretsite').style.display = "block";
-                setTimeout(function(){window.location.href = "http://78.63.40.199:2095";}, 3000)
-                 return false;
-              }
-              if(e.ctrlKey && e.shiftKey && e.keyCode == 'J'.charCodeAt(0)) {
-                 return false;
-              }
-              if(e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) {
-                 return false;
-              }
-            }
-            
-            setInterval(function(){
-
-              debugger;
-              //console.profile();
-              //console.profileEnd();
-              //if (console.clear) {
-                //console.clear();
-              //}
-              
-            },150)
-          }
-          function onSubmit() {
-            grecaptcha.render(document.getElementById('recaptcha_verify'), {
-              'sitekey' : '6LdJg1UkAAAAADPB7eAzWRGEi8GArEkiCQbSX1PM',
-              'theme' : 'light',
-              callback: onSuccess
-            });
-          }
-        </script>
         <script src="./js/lib/clippy.min.js"></script>
         <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" /> 
         <meta name="mobile-web-app-capable" content="yes" />
@@ -249,16 +198,16 @@
     </head>
     <body oncontextmenu="return false">
         <style id="theme"></style>
-        <audio id="error" src="/sfx/error.mp3"></audio>
-        <audio id="jumpscare" src="hypnobehh.mp3" loop></audio>
+        <audio id="error" src="/sfx/error.ogg"></audio>
+        <audio id="jumpscare" src="/sfx/hypnobehh.mp3" loop></audio>
         <div id="content">
             <div id="news"></div>
             <div id="bonzi_tv"></div>
 			<div id="log" style="display:none;">
 			<div id="mainlog" style="display:none;">
-			<div id="title">Bonzi LOG ™ <i onclick="$('#logshow').show();$('#mainlog').hide()" class="fa fa-close" aria-hidden="true"></i></div>
+			<div id="title">BonziLOG™ <i onclick="$('#logshow').show();$('#mainlog').hide()" class="fa fa-close" aria-hidden="true"></i></div>
 			<div id="logcontent">
-				<p>Welcome to BONZIWORLD.CO<br><small>skidded (copy and pasted) by seamoose</small></p>
+				<p>Welcome to BONZIWORLD.CO!<br>Time to meme!</br></p>
 			</div>
 			</div>
 			<button id="logshow" onclick="showtoggle()"><i class="fa fa-bars" aria-hidden="true"></i></button>
@@ -301,7 +250,7 @@
             <div id="main"></div>
             <table id="chat_bar">
                 <tr>
-                    <td id="chat_send">Send</td> 
+                    <td id="chat_send">send</td> 
                     <td id="chat_message_cont" style="padding:1px;">
                         <input id="chat_message" type="text" placeholder="Enter a message" style="left:-5px;height:66%;position:relative;font-size:17px;top:0px;padding:3px;border-radius:5px;"/>
                     </td>
@@ -319,19 +268,22 @@
 				<!-- i'm sick of putting my thoughts in the README bubble -->
                 <div id="login_headline" style="display: block;">
 					Having problems with the site? CTRL+SHIFT+R or Clear site cache! Laggy, or slow? Use the Lite Version!
-					<br>
+					<!-- <br>
 					ALERT: Rules are back. Follow them or else you will be punished.
 					<br>
-					Due to Fuckune's fetish of doing cyberattacks against this site 24/7, we have enabled Under Attack Mode permanently. He is committing federal crimes and nobody is doing anything about it.
+					Due to Fuckune's fetish of doing cyberattacks against this site 24/7, we have enabled Under Attack Mode permanently. He is committing federal crimes and nobody is doing anything about it. -->
+                    <br>
+                    Having problems with the videos in the bonzi_tv room? Use the command: "/setbonzitvvid2 9TnhPNpEakU"!
+                </br>
 				</div>
                 <div id="login_readme" style="display: none;">
-                    Make sure you read the <a href="javascript:window.open('https://bonziworld.co/readme/','readme','popup,menubar=no')">README</a> and <a href="javascript:window.open('https://bonziworld.co/rules/','rules','popup,menubar=no')">RULES</a> before use.
-					<hr>
-					<a href="javascript:window.open('./misc','misc','popup,menubar=no')">Miscellaneous Links</a> <a href="./lite/">BonziWORLD CE Lite</a>
+                    Make sure to check out the <a id="readme" href="../readme" target="_blank">README</a> before use.
+					<!--<hr>
+					<a href="javascript:window.open('./misc','misc','popup,menubar=no')">Miscellaneous Links</a> <a href="./lite/">BonziWORLD CE Lite</a>-->
 				</div>
-                <div id="login_load">loading... <img id="loading_cursor" src="./img/cursors/hourglas.gif"></div>
-                <div id="recaptcha_verify" class="g-recaptcha" data-sitekey="6Len81UkAAAAANyLdzauK4uOSNvwOBWL9BwBcDU0" data-callback="onSubmit" data-size="invisible"></div>
-                <div id="login_version">Version 1.14.4 - The Optimization Update<br><small>Made with heyjoeway's BonziWORLD Version 1.6.0</small><br><a href="#" onclick="promptForServerURL()">Connect to a 3rd party server</a></div>
+                <div id="login_load">loading<!--... <img id="loading_cursor" src="./img/cursors/hourglas.gif">--></div>
+                <!--<div id="recaptcha_verify" class="g-recaptcha" data-sitekey="6Len81UkAAAAANyLdzauK4uOSNvwOBWL9BwBcDU0" data-callback="onSubmit" data-size="invisible"></div>-->
+                <div id="login_version">Version 1.16 - The BWR Update<!--<br><small>Made with heyjoeway's BonziWORLD Version 1.6.0</small>--><br><a href="#" onclick="promptForServerURL()">Connect to a 3rd party server</a></div>
 				<div id="login_social"><a class="fab fa-twitter" href="https://twitter.com/BonziWORLDCE"></a> <a class="fab fa-youtube" href="https://www.youtube.com/@bonziworldce"></a> <a class="fab fa-discord" href="https://discord.gg/PD9Tbr7Efh"></a> </div>
 				<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
 
@@ -424,15 +376,23 @@
                 <img src="./img/error/logo.png" />
                 <br />
                 <br />
-                <h1>BonziWORLD.exe has encountered an error and needs to close.</h1>
-                <p>The server may have been reset or you have been disconnected from the server. Try reloading the page. If reloading doesn't work and your internet is okay, then panic. We will be back up soon&trade; though.</p>
+                <h1>BonziWORLD.exe has encountered an error and needs to close.</h1><br>
+                Nah, but seriously there was an error and you got disconnected from the server. Chances are, your internet just died out for a brief moment or your device went to sleep. Otherwise the server just screwed up.<br>
+                <br>
+                Try and reload the page. If that doesn't work and your internet is okay, then panic. We'll probably be back up Soon&trade; though.<br>
+                <br>
+                <a href="#" onClick="window.location.reload()">Reload?</a><br>
+                <br>
+                Room ID - <span class="room_id">???</span><br>
+                <!--<br /> -->
+              <!--<p>If the server is not working or it's temporarily down, you can also try <a href="http://78.63.40.199:2095">Onute's version</a> until the main server comes back online.<br>If that site is offline, you could also try <a href="http://server.erik.red:3000">server.erik.red</a></p>-->
+              <!--<br>-->
+                <!--<a href="#" onclick="window.location.reload()">Reload?</a>
                 <br />
-              <p>If the server is not working or it's temporarily down, you can also try <a href="http://78.63.40.199:2095">Onute's version</a> until the main server comes back online.<br>If that site is offline, you could also try <a href="http://server.erik.red:3000">server.erik.red</a></p>
-              <br>
-                <a href="#" onclick="window.location.reload()">Reload?</a>
+                Room ID - <span class="room_id">???</span><br>-->
             </div>
         </div>
-      <div id="page_consoledisabled" class="page" style="display: none;">
+      <!--<div id="page_consoledisabled" class="page" style="display: none;">
             <div id="consoledisabled_cont" class="message_cont">
                 <img src="./img/ban/logo.png" />
                 <br />
@@ -442,6 +402,24 @@
                 <p>This is to prevent malicious javascript attacks.</p>
                 <br />
                 <a href="#" onclick="window.location.reload()">Reload?</a>
+            </div>
+        </div>-->
+        <div id="page_jumpscare" class="page" style="display: none;">
+            <div id="jumpscare_cont" class="message_cont">
+                <img src="./img/ban/logo.png" />
+                <br />
+                <br />
+                <h1>ASSHOLE</h1><br>
+                FUCK YOU!<br>
+                <a href="#" onClick="window.location.reload()">Reload?</a><br>
+                <br>
+                Room ID - <span class="room_id">???</span><br>
+                <!--<br /> -->
+              <!--<p>If the server is not working or it's temporarily down, you can also try <a href="http://78.63.40.199:2095">Onute's version</a> until the main server comes back online.<br>If that site is offline, you could also try <a href="http://server.erik.red:3000">server.erik.red</a></p>-->
+              <!--<br>-->
+                <!--<a href="#" onclick="window.location.reload()">Reload?</a>
+                <br />
+                Room ID - <span class="room_id">???</span><br>-->
             </div>
         </div>
       <div id="page_secretsite" class="page" style="display: none;">
@@ -455,7 +433,7 @@
         </div>
         <div id="page_reboot" class="page" style="display: none;">
             <div id="error_cont" class="message_cont">
-                <img src="./img/error/logo.png" />
+                <img src="./img/ban/logo.png" />
                 <br />
                 <br />
                 <h1>BonziWORLD is restarting...</h1>
@@ -522,7 +500,7 @@
                 <br />
                 <br />
                 <b>Why? </b>
-                <span id="ban_reason"></span>
+                <span id="ban_reason">You got banned.</span>
                 <br />
                 <b>When is it over? </b>
                 <span id="ban_end"></span>
@@ -538,8 +516,7 @@
                 <br />
                 <br />
                 <b>Why? </b>
-                <span id="kick_reason"></span>
-              <p>The admins kicked you because you are pissing them off.</p>
+                <span id="kick_reason">You got kicked.</span>
                 <br />
             </div>
         </div>
@@ -650,7 +627,10 @@
               if (url) {
                 safeMode = true;
                 socket = io(url);
-                if(url.includes('bonzi.lol')){alert("This server is too unsafe to connect. It may be 'secure', but the admins can grab your IP by using their context menu. This will only occur if you are on their enemy list.");socket.disconnect()}
+                if(url.includes('bonziworld.net')){alert("This server is too unsafe to connect. It may be 'secure', This will only occur.");socket.disconnect()}
+                  if(url.includes('bonziworld.kr')){alert("This server is too unsafe to connect. It may be 'secure' as well, This will only occur too.");socket.disconnect()}
+                if(url.includes('bonzi.lol')){alert("This server is too unsafe to connect. It may be 'secure', but the admins can grab your IP by using their context menu. This will only occur if you are on their enemy list."),alert("Oh, nevermind...");}
+                if(url.includes('http://server.erik.red:3000')){alert("This server is too unsafe to connect. This will only occur.");socket.disconnect()}
               }
               
             }
@@ -802,15 +782,15 @@
 
             function onWindowResize() {
                 console.log(mycanvas);
-                //console.log('??');
+                console.log('??');
                 mycanvas.canvas.width = window.innerWidth;
                 mycanvas.canvas.height = window.innerHeight;
                 mycanvas.canvas.style.width = window.innerWidth + "px";
                 mycanvas.canvas.style.height = window.innerHeight + "px";
 
-                //console.log('resize');
+                console.log('resize');
 
-                //document.location.reload(true);
+                document.location.reload(true);
             }
         </script>
     </body>
